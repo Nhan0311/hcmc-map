@@ -2,9 +2,25 @@
    Sinh bởi tools/thu_thap_tin.mjs, chạy theo lịch trong
    .github/workflows/tin-ngap.yml. Ảnh và bản quyền thuộc các toà soạn. */
 window.TIN_NGAP = {
- "capNhat": "2026-11-29T19:05:22.889Z",
+ "capNhat": "2026-11-30T04:04:14.463Z",
  "nguon": "RSS công khai của các toà soạn Việt Nam + Google News. Ảnh và bản quyền thuộc toà soạn; chỉ hiện ảnh do chính họ đặt trong feed của mình, luôn kèm tên báo và liên kết về bài gốc.",
  "items": [
+  {
+   "t": "Hết cảnh bì bõm nhờ dự án ngăn triều, bà con ai cũng vui mừng",
+   "u": "https://tuoitre.vn/het-canh-bi-bom-nho-du-an-ngan-trieu-ba-con-ai-cung-vui-mung-100261129222121038.htm",
+   "s": "Tuổi Trẻ",
+   "d": "2026-11-30",
+   "img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/29/1795933235093412866886214095446041286688621409544605962d8571e5bb5e2bdaf0f6146fa9584-1795964938056233460511-109-0-1709-2560-crop-17959656947061558920837.jpg",
+   "c": "hcmc",
+   "fp": [
+    "Võ Văn Kiệt × Hồ Học Lãm",
+    "Trần Xuân Soạn",
+    "Phạm Hữu Lầu",
+    "Nguyễn Bình"
+   ],
+   "z": [],
+   "canh": 1
+  },
   {
    "t": "'Cảnh tượng lạ' ở khu Nam TPHCM dù mưa lớn, triều cường dâng cao",
    "u": "https://tienphong.vn/canh-tuong-la-o-khu-nam-tphcm-du-mua-lon-trieu-cuong-dang-cao-post1898397.tpo",
@@ -1064,17 +1080,6 @@ window.TIN_NGAP = {
    "s": "Dân Trí",
    "d": "2026-10-26",
    "img": "https://icdn.dantri.com.vn/2026/10/26/ng5-1793009901725.jpg",
-   "c": "hcmc",
-   "fp": [],
-   "z": [],
-   "canh": 1
-  },
-  {
-   "t": "Lý do Trường tiểu học Bình Triệu ở TP.HCM hay ngập",
-   "u": "https://tuoitre.vn/ly-do-truong-tieu-hoc-binh-trieu-o-tphcm-hay-ngap-100261026165108261.htm",
-   "s": "Tuổi Trẻ",
-   "d": "2026-10-26",
-   "img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/10/26/hinh-4422-1793007637241357157266-0-0-1250-2000-crop-1793008008519300756512.jpg",
    "c": "hcmc",
    "fp": [],
    "z": [],
