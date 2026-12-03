@@ -2,9 +2,20 @@
    Sinh bởi tools/thu_thap_tin.mjs, chạy theo lịch trong
    .github/workflows/tin-ngap.yml. Ảnh và bản quyền thuộc các toà soạn. */
 window.TIN_NGAP = {
- "capNhat": "2026-12-02T08:40:06.652Z",
+ "capNhat": "2026-12-03T13:13:16.637Z",
  "nguon": "RSS công khai của các toà soạn Việt Nam + Google News. Ảnh và bản quyền thuộc toà soạn; chỉ hiện ảnh do chính họ đặt trong feed của mình, luôn kèm tên báo và liên kết về bài gốc.",
  "items": [
+  {
+   "t": "Người dân khu Nam TP.HCM ngủ ngon sau nhiều năm sống chung với triều cường",
+   "u": "https://vtcnews.vn/nguoi-dan-khu-nam-tp-hcm-ngu-ngon-sau-nhieu-nam-song-chung-voi-trieu-cuong-ar1055164.html",
+   "s": "VTC News",
+   "d": "2026-12-03",
+   "img": "https://cdn-i.vtcnews.vn/resize/gn/upload/2026/12/03/cong-ngan-trieu-1-13100876.jpg",
+   "c": "hcmc",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
   {
    "t": "Hết cảnh bì bõm nhờ dự án ngăn triều, bà con ai cũng vui mừng",
    "u": "https://tuoitre.vn/het-canh-bi-bom-nho-du-an-ngan-trieu-ba-con-ai-cung-vui-mung-100261129222121038.htm",
@@ -1072,17 +1083,6 @@ window.TIN_NGAP = {
    "z": [
     "VT Vũng Tàu"
    ],
-   "canh": 1
-  },
-  {
-   "t": "Học sinh bì bõm lội nước về nhà vì triều cường dâng giờ tan tầm ở TPHCM",
-   "u": "https://dantri.com.vn/thoi-su/hoc-sinh-bi-bom-loi-nuoc-ve-nha-vi-trieu-cuong-dang-gio-tan-tam-o-tphcm-20261026172327986.htm",
-   "s": "Dân Trí",
-   "d": "2026-10-26",
-   "img": "https://icdn.dantri.com.vn/2026/10/26/ng5-1793009901725.jpg",
-   "c": "hcmc",
-   "fp": [],
-   "z": [],
    "canh": 1
   },
   {
