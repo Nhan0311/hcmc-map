@@ -2,9 +2,20 @@
    Sinh bởi tools/thu_thap_tin.mjs, chạy theo lịch trong
    .github/workflows/tin-ngap.yml. Ảnh và bản quyền thuộc các toà soạn. */
 window.TIN_NGAP = {
- "capNhat": "2026-12-05T04:11:12.109Z",
+ "capNhat": "2026-12-05T19:10:34.084Z",
  "nguon": "RSS công khai của các toà soạn Việt Nam + Google News. Ảnh và bản quyền thuộc toà soạn; chỉ hiện ảnh do chính họ đặt trong feed của mình, luôn kèm tên báo và liên kết về bài gốc.",
  "items": [
+  {
+   "t": "Cược nguy hiểm dưới cống tối, công nhân thoát nước âm thầm chống ngập cho Thủ đô",
+   "u": "https://vtcnews.vn/cuoc-nguy-hiem-duoi-cong-toi-cong-nhan-thoat-nuoc-am-tham-chong-ngap-cho-thu-do-ar1055279.html",
+   "s": "VTC News",
+   "d": "2026-12-05",
+   "img": "https://cdn-i.vtcnews.vn/resize/gn/upload/2026/12/05/thoat-nuoc-ha-noi-13161832.jpg",
+   "c": "hanoi",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
   {
    "t": "Người dân khu Nam TP.HCM ngủ ngon sau nhiều năm sống chung với triều cường",
    "u": "https://vtcnews.vn/nguoi-dan-khu-nam-tp-hcm-ngu-ngon-sau-nhieu-nam-song-chung-voi-trieu-cuong-ar1055164.html",
@@ -2074,17 +2085,6 @@ window.TIN_NGAP = {
    "s": "VTC News",
    "d": "2026-09-17",
    "img": "https://cdn-i.vtcnews.vn/resize/gn/upload/2026/09/17/duong-ha-noi-23125239.jpeg",
-   "c": "hanoi",
-   "fp": [],
-   "z": [],
-   "canh": 1
-  },
-  {
-   "t": "Hà Nội: Điểm ngập từng mất 4-10 giờ rút nước, nay nhanh đến bất ngờ",
-   "u": "https://vietnamnet.vn/ha-noi-diem-ngap-tung-mat-4-10-gio-rut-nuoc-nay-nhanh-den-bat-ngo-2556321.html",
-   "s": "VietnamNet",
-   "d": "2026-09-17",
-   "img": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/9/17/ha-noi-diem-ngap-tung-mat-4-10-gio-rut-nuoc-nay-nhanh-den-bat-ngo-3978.jpg?width=0&s=wseZVs3ZeKod4b265NrtCQ",
    "c": "hanoi",
    "fp": [],
    "z": [],
