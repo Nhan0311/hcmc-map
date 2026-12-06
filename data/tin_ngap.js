@@ -2,9 +2,31 @@
    Sinh bởi tools/thu_thap_tin.mjs, chạy theo lịch trong
    .github/workflows/tin-ngap.yml. Ảnh và bản quyền thuộc các toà soạn. */
 window.TIN_NGAP = {
- "capNhat": "2026-12-05T19:10:34.084Z",
+ "capNhat": "2026-12-06T03:46:48.336Z",
  "nguon": "RSS công khai của các toà soạn Việt Nam + Google News. Ảnh và bản quyền thuộc toà soạn; chỉ hiện ảnh do chính họ đặt trong feed của mình, luôn kèm tên báo và liên kết về bài gốc.",
  "items": [
+  {
+   "t": "Nam Bộ mưa dông gia tăng, TPHCM đề phòng triều cường đạt 1,6m",
+   "u": "https://dantri.com.vn/thoi-su/nam-bo-mua-dong-gia-tang-tphcm-de-phong-trieu-cuong-dat-16m-20261205162853705.htm",
+   "s": "Dân Trí",
+   "d": "2026-12-05",
+   "img": "https://cdnphoto.dantri.com.vn/KkkMaHs0bo2btsIUtt5yxDmbmPQ=/2026/11/09/n8-1794224544618.jpg",
+   "c": "hcmc",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
+  {
+   "t": "Cần ph&aacute;t huy tối đa hiệu quả chống ngập",
+   "u": "https://thanhnien.vn/can-phat-huy-toi-da-hieu-qua-chong-ngap-185261205212337205.htm",
+   "s": "Thanh Niên",
+   "d": "2026-12-05",
+   "img": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/5/an-xuan-soan-thoat-canh-bi-bom-ngap-nuoc-sau-khi-cong-ngan-trieu-tan-thuan-hoat-donganh-pham-huu-copy-179648017555813146235-0-46-600-1006-crop-17964801989981024138481.jpg",
+   "c": "hcmc",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
   {
    "t": "Cược nguy hiểm dưới cống tối, công nhân thoát nước âm thầm chống ngập cho Thủ đô",
    "u": "https://vtcnews.vn/cuoc-nguy-hiem-duoi-cong-toi-cong-nhan-thoat-nuoc-am-tham-chong-ngap-cho-thu-do-ar1055279.html",
@@ -1070,30 +1092,6 @@ window.TIN_NGAP = {
     "Trần Xuân Soạn"
    ],
    "z": [],
-   "canh": 1
-  },
-  {
-   "t": "Trung bộ mưa lớn từ chiều tối 27-10, Nam bộ chuẩn bị đón triều cường",
-   "u": "https://www.sggp.org.vn/trung-bo-mua-lon-tu-chieu-toi-27-10-nam-bo-chuan-bi-don-trieu-cuong-post878575.html",
-   "s": "SGGP",
-   "d": "2026-10-26",
-   "img": "https://image.sggp.org.vn/Uploaded/2026/drkxraekxq/2026_09_10/nam-bo-co-mua-dong-cuc-bo-co-mua-rat-to-tren-100mm-1277-5050.gif",
-   "c": "hcmc",
-   "fp": [],
-   "z": [],
-   "canh": 1
-  },
-  {
-   "t": "Dự báo Nam bộ tăng mưa trở lại từ 27-10",
-   "u": "https://www.sggp.org.vn/du-bao-nam-bo-tang-mua-tro-lai-tu-27-10-post878553.html",
-   "s": "SGGP",
-   "d": "2026-10-26",
-   "img": "https://image.sggp.org.vn/w800/Uploaded/2026/evesfnbfjpy/2026_10_26/af672acf0db88de6d4a9-4868-8722jpg-5006-1563.jpg.webp",
-   "c": "hcmc",
-   "fp": [],
-   "z": [
-    "VT Vũng Tàu"
-   ],
    "canh": 1
   },
   {
