@@ -2,9 +2,20 @@
    Sinh bởi tools/thu_thap_tin.mjs, chạy theo lịch trong
    .github/workflows/tin-ngap.yml. Ảnh và bản quyền thuộc các toà soạn. */
 window.TIN_NGAP = {
- "capNhat": "2026-12-06T19:08:22.757Z",
+ "capNhat": "2026-12-07T04:07:50.045Z",
  "nguon": "RSS công khai của các toà soạn Việt Nam + Google News. Ảnh và bản quyền thuộc toà soạn; chỉ hiện ảnh do chính họ đặt trong feed của mình, luôn kèm tên báo và liên kết về bài gốc.",
  "items": [
+  {
+   "t": "Hà Nội tập trung xử lý ô nhiễm môi trường, giảm úng ngập đô thị",
+   "u": "https://www.sggp.org.vn/ha-noi-tap-trung-xu-ly-o-nhiem-moi-truong-giam-ung-ngap-do-thi-post885535.html",
+   "s": "SGGP",
+   "d": "2026-12-07",
+   "img": "https://image.sggp.org.vn/w800/Uploaded/2026/divpcwvo/2026_10_13/tmc01720-627-6588.jpg.webp",
+   "c": "hanoi",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
   {
    "t": "Nam Bộ mưa dông gia tăng, TPHCM đề phòng triều cường đạt 1,6m",
    "u": "https://dantri.com.vn/thoi-su/nam-bo-mua-dong-gia-tang-tphcm-de-phong-trieu-cuong-dat-16m-20261205162853705.htm",
@@ -2072,17 +2083,6 @@ window.TIN_NGAP = {
    "s": "VnExpress",
    "d": "2026-09-17",
    "img": "https://vcdn1-vnexpress.vnecdn.net/2026/09/17/phudo-1784042678-1784042732-17-2701-4161-1789659436.webp?w=1200&amp;h=0&amp;q=100&amp;dpr=1&amp;fit=crop&amp;s=m5kptJfoXv9EeqJzasv_BQ",
-   "c": "hanoi",
-   "fp": [],
-   "z": [],
-   "canh": 1
-  },
-  {
-   "t": "Sở Xây dựng Hà Nội: Các công trình chống úng ngập phát huy hiệu quả",
-   "u": "https://vtcnews.vn/so-xay-dung-ha-noi-cac-cong-trinh-chong-ung-ngap-phat-huy-hieu-qua-ar1040368.html",
-   "s": "VTC News",
-   "d": "2026-09-17",
-   "img": "https://cdn-i.vtcnews.vn/resize/gn/upload/2026/09/17/duong-ha-noi-23125239.jpeg",
    "c": "hanoi",
    "fp": [],
    "z": [],
