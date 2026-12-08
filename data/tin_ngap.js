@@ -2,9 +2,22 @@
    Sinh bởi tools/thu_thap_tin.mjs, chạy theo lịch trong
    .github/workflows/tin-ngap.yml. Ảnh và bản quyền thuộc các toà soạn. */
 window.TIN_NGAP = {
- "capNhat": "2026-12-07T04:07:50.045Z",
+ "capNhat": "2026-12-08T00:24:50.752Z",
  "nguon": "RSS công khai của các toà soạn Việt Nam + Google News. Ảnh và bản quyền thuộc toà soạn; chỉ hiện ảnh do chính họ đặt trong feed của mình, luôn kèm tên báo và liên kết về bài gốc.",
  "items": [
+  {
+   "t": "TPHCM sắp đón triều cường đạt đỉnh, có nơi vượt báo động 3",
+   "u": "https://dantri.com.vn/thoi-su/tphcm-sap-don-trieu-cuong-dat-dinh-co-noi-vuot-bao-dong-3-20261207194434719.htm",
+   "s": "Dân Trí",
+   "d": "2026-12-07",
+   "img": "https://cdnphoto.dantri.com.vn/kfn-q7K5jszf8VoNhudb8g6R3-g=/2026/10/26/ng3-1793009900354.jpg",
+   "c": "hcmc",
+   "fp": [],
+   "z": [
+    "BD Thủ Dầu Một"
+   ],
+   "canh": 1
+  },
   {
    "t": "Hà Nội tập trung xử lý ô nhiễm môi trường, giảm úng ngập đô thị",
    "u": "https://www.sggp.org.vn/ha-noi-tap-trung-xu-ly-o-nhiem-moi-truong-giam-ung-ngap-do-thi-post885535.html",
@@ -1089,19 +1102,6 @@ window.TIN_NGAP = {
    "img": "https://photo.znews.vn/w660/Uploaded/anqyy/2026_10_27/trieu_cuong_znews_1793099361895_8623136932028132773_g3052018840513642836_3857ec3dde949c24a034a55b8da127aa.jpg",
    "c": "hcmc",
    "fp": [],
-   "z": [],
-   "canh": 1
-  },
-  {
-   "t": "Triều cường dâng cao giờ tan tầm gây đảo lộn cuộc sống, sinh hoạt người dân TPHCM",
-   "u": "https://tienphong.vn/trieu-cuong-dang-cao-gio-tan-tam-gay-dao-lon-cuoc-song-sinh-hoat-nguoi-dan-tphcm-post1888807.tpo",
-   "s": "Tiền Phong",
-   "d": "2026-10-26",
-   "img": "https://cdn.tienphong.vn/images/rKxAQ4QOt_t5utGxG_Wty8Xjz1f8OzTt0ag92TRlVp5osPzkKl-zNIn7C9e8_y70/tp-trieu-cuong-3129.jpg.avif",
-   "c": "hcmc",
-   "fp": [
-    "Trần Xuân Soạn"
-   ],
    "z": [],
    "canh": 1
   },
