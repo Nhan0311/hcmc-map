@@ -2,9 +2,20 @@
    Sinh bởi tools/thu_thap_tin.mjs, chạy theo lịch trong
    .github/workflows/tin-ngap.yml. Ảnh và bản quyền thuộc các toà soạn. */
 window.TIN_NGAP = {
- "capNhat": "2026-12-09T07:34:54.907Z",
+ "capNhat": "2026-12-10T01:23:06.902Z",
  "nguon": "RSS công khai của các toà soạn Việt Nam + Google News. Ảnh và bản quyền thuộc toà soạn; chỉ hiện ảnh do chính họ đặt trong feed của mình, luôn kèm tên báo và liên kết về bài gốc.",
  "items": [
+  {
+   "t": "Nam Bộ nắng nóng 35 độ C, TPHCM đề phòng triều cường dâng cao",
+   "u": "https://dantri.com.vn/thoi-su/nam-bo-nang-nong-35-do-c-tphcm-de-phong-trieu-cuong-dang-cao-20261209200018894.htm",
+   "s": "Dân Trí",
+   "d": "2026-12-09",
+   "img": "https://cdnphoto.dantri.com.vn/HMY1LGQLD6SCd1rNh2bIzCgKAk4=/2026/07/15/muadong1-1784121024673.jpg",
+   "c": "hcmc",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
   {
    "t": "TPHCM sắp đón triều cường đạt đỉnh, có nơi vượt báo động 3",
    "u": "https://dantri.com.vn/thoi-su/tphcm-sap-don-trieu-cuong-dat-dinh-co-noi-vuot-bao-dong-3-20261207194434719.htm",
@@ -1089,17 +1100,6 @@ window.TIN_NGAP = {
    "s": "Dân Trí",
    "d": "2026-10-27",
    "img": "https://icdn.dantri.com.vn/2026/10/26/ng4-1793009900935.jpg",
-   "c": "hcmc",
-   "fp": [],
-   "z": [],
-   "canh": 1
-  },
-  {
-   "t": "Thời tiết và triều cường TP.HCM ngày 28/10",
-   "u": "https://lifestyle.zingnews.vn/thoi-tiet-va-trieu-cuong-tphcm-ngay-2810-post1692566.html",
-   "s": "Znews",
-   "d": "2026-10-27",
-   "img": "https://photo.znews.vn/w660/Uploaded/anqyy/2026_10_27/trieu_cuong_znews_1793099361895_8623136932028132773_g3052018840513642836_3857ec3dde949c24a034a55b8da127aa.jpg",
    "c": "hcmc",
    "fp": [],
    "z": [],
