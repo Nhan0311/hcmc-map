@@ -2,9 +2,20 @@
    Sinh bởi tools/thu_thap_tin.mjs, chạy theo lịch trong
    .github/workflows/tin-ngap.yml. Ảnh và bản quyền thuộc các toà soạn. */
 window.TIN_NGAP = {
- "capNhat": "2026-12-10T01:23:06.902Z",
+ "capNhat": "2026-12-11T04:17:26.705Z",
  "nguon": "RSS công khai của các toà soạn Việt Nam + Google News. Ảnh và bản quyền thuộc toà soạn; chỉ hiện ảnh do chính họ đặt trong feed của mình, luôn kèm tên báo và liên kết về bài gốc.",
  "items": [
+  {
+   "t": "Dành không gian cho nước để hạn chế ngập úng",
+   "u": "https://baoxaydung.vn/danh-khong-gian-cho-nuoc-de-han-che-ngap-ung-192261209095645233.htm",
+   "s": "Báo Giao thông",
+   "d": "2026-12-11",
+   "img": "https://baoxaydung.mediacdn.vn/zoom/600_315/603483875699699712/2026/12/9/anh-2-qhkt-1796784889900267201022-0-200-1125-2000-crop-17967850084311141657272.jpg",
+   "c": "hanoi",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
   {
    "t": "Nam Bộ nắng nóng 35 độ C, TPHCM đề phòng triều cường dâng cao",
    "u": "https://dantri.com.vn/thoi-su/nam-bo-nang-nong-35-do-c-tphcm-de-phong-trieu-cuong-dang-cao-20261209200018894.htm",
@@ -2072,17 +2083,6 @@ window.TIN_NGAP = {
    "s": "Dân Trí",
    "d": "2026-09-17",
    "img": "https://icdn.dantri.com.vn/2026/09/17/hien-truong-3-edited-1789660881876.jpg",
-   "c": "hanoi",
-   "fp": [],
-   "z": [],
-   "canh": 1
-  },
-  {
-   "t": "Sở Xây dựng Hà Nội: Công trình chống ngập khẩn cấp phát huy hiệu quả",
-   "u": "https://vnexpress.net/so-xay-dung-ha-noi-cong-trinh-chong-ngap-khan-cap-phat-huy-hieu-qua-5121555.html",
-   "s": "VnExpress",
-   "d": "2026-09-17",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/09/17/phudo-1784042678-1784042732-17-2701-4161-1789659436.webp?w=1200&amp;h=0&amp;q=100&amp;dpr=1&amp;fit=crop&amp;s=m5kptJfoXv9EeqJzasv_BQ",
    "c": "hanoi",
    "fp": [],
    "z": [],
