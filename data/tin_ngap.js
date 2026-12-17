@@ -2,9 +2,20 @@
    Sinh bởi tools/thu_thap_tin.mjs, chạy theo lịch trong
    .github/workflows/tin-ngap.yml. Ảnh và bản quyền thuộc các toà soạn. */
 window.TIN_NGAP = {
- "capNhat": "2026-12-17T03:08:16.891Z",
+ "capNhat": "2026-12-17T17:09:23.653Z",
  "nguon": "RSS công khai của các toà soạn Việt Nam + Google News. Ảnh và bản quyền thuộc toà soạn; chỉ hiện ảnh do chính họ đặt trong feed của mình, luôn kèm tên báo và liên kết về bài gốc.",
  "items": [
+  {
+   "t": "TP.HCM tìm lời giải chống ngập: Đề xuất 'cao tốc thoát nước' và xã hội hóa hầm chứa nước ngầm",
+   "u": "https://tuoitre.vn/tphcm-tim-loi-giai-chong-ngap-de-xuat-cao-toc-thoat-nuoc-va-xa-hoi-hoa-ham-chua-nuoc-ngam-100261217114018289.htm",
+   "s": "Tuổi Trẻ",
+   "d": "2026-12-17",
+   "img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/17/thiet-ke-chua-co-ten-1797482243976867461997-13-0-978-1544-crop-17974822545041491602618.png",
+   "c": "hcmc",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
   {
    "t": "Dành không gian cho nước để hạn chế ngập úng",
    "u": "https://baoxaydung.vn/danh-khong-gian-cho-nuoc-de-han-che-ngap-ung-192261209095645233.htm",
@@ -1100,17 +1111,6 @@ window.TIN_NGAP = {
    "s": "Tuổi Trẻ",
    "d": "2026-10-27",
    "img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/10/27/img5692-1793099741998123831069-0-0-1600-2560-crop-17931008844661764922203.jpg",
-   "c": "hcmc",
-   "fp": [],
-   "z": [],
-   "canh": 1
-  },
-  {
-   "t": "Triều cường ở TPHCM tiếp tục dâng cao, đề phòng ngập vào chiều tối",
-   "u": "https://dantri.com.vn/thoi-tiet/trieu-cuong-o-tphcm-tiep-tuc-dang-cao-de-phong-ngap-vao-chieu-toi-20261027202448977.htm",
-   "s": "Dân Trí",
-   "d": "2026-10-27",
-   "img": "https://icdn.dantri.com.vn/2026/10/26/ng4-1793009900935.jpg",
    "c": "hcmc",
    "fp": [],
    "z": [],
