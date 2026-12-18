@@ -2,9 +2,20 @@
    Sinh bởi tools/thu_thap_tin.mjs, chạy theo lịch trong
    .github/workflows/tin-ngap.yml. Ảnh và bản quyền thuộc các toà soạn. */
 window.TIN_NGAP = {
- "capNhat": "2026-12-18T02:01:33.840Z",
+ "capNhat": "2026-12-18T16:40:24.773Z",
  "nguon": "RSS công khai của các toà soạn Việt Nam + Google News. Ảnh và bản quyền thuộc toà soạn; chỉ hiện ảnh do chính họ đặt trong feed của mình, luôn kèm tên báo và liên kết về bài gốc.",
  "items": [
+  {
+   "t": "Thứ trưởng Bộ Nông nghiệp và Môi trường: Ưu tiên ‘ngăn lớn’ để giải quyết ngập do triều cường TP.HCM",
+   "u": "https://tuoitre.vn/thu-truong-bo-nong-nghiep-va-moi-truong-uu-tien-ngan-lon-de-giai-quyet-ngap-do-trieu-cuong-tphcm-100261218133449274.htm",
+   "s": "Tuổi Trẻ",
+   "d": "2026-12-18",
+   "img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/18/thu-truong-17975782095822120428205-343-760-1468-2560-crop-1797578268240436823166.jpg",
+   "c": "hcmc",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
   {
    "t": "TP.HCM tìm lời giải chống ngập: Đề xuất 'cao tốc thoát nước' và xã hội hóa hầm chứa nước ngầm",
    "u": "https://tuoitre.vn/tphcm-tim-loi-giai-chong-ngap-de-xuat-cao-toc-thoat-nuoc-va-xa-hoi-hoa-ham-chua-nuoc-ngam-100261217114018289.htm",
@@ -1103,17 +1114,6 @@ window.TIN_NGAP = {
    "z": [
     "District 7"
    ],
-   "canh": 1
-  },
-  {
-   "t": "Triều cường gây ngập sâu, trường học giăng dây cảnh báo, người dân dắt xe lội nước về nhà",
-   "u": "https://tuoitre.vn/trieu-cuong-gay-ngap-sau-truong-hoc-giang-day-canh-bao-nguoi-dan-dat-xe-loi-nuoc-ve-nha-100261027184308737.htm",
-   "s": "Tuổi Trẻ",
-   "d": "2026-10-27",
-   "img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/10/27/img5692-1793099741998123831069-0-0-1600-2560-crop-17931008844661764922203.jpg",
-   "c": "hcmc",
-   "fp": [],
-   "z": [],
    "canh": 1
   },
   {
