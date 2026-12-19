@@ -2,9 +2,20 @@
    Sinh bởi tools/thu_thap_tin.mjs, chạy theo lịch trong
    .github/workflows/tin-ngap.yml. Ảnh và bản quyền thuộc các toà soạn. */
 window.TIN_NGAP = {
- "capNhat": "2026-12-18T16:40:24.773Z",
+ "capNhat": "2026-12-19T01:58:09.529Z",
  "nguon": "RSS công khai của các toà soạn Việt Nam + Google News. Ảnh và bản quyền thuộc toà soạn; chỉ hiện ảnh do chính họ đặt trong feed của mình, luôn kèm tên báo và liên kết về bài gốc.",
  "items": [
+  {
+   "t": "Miền Bắc rét hại, miền Trung mưa lớn, miền Nam nắng nóng",
+   "u": "https://www.sggp.org.vn/mien-bac-ret-hai-mien-trung-mua-lon-mien-nam-nang-nong-post887525.html",
+   "s": "SGGP",
+   "d": "2026-12-19",
+   "img": "https://image.sggp.org.vn/w800/Uploaded/2026/evesfnbfjpy/2026_01_02/1112ret-2590-51-6951.jpg.webp",
+   "c": "hcmc",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
   {
    "t": "Thứ trưởng Bộ Nông nghiệp và Môi trường: Ưu tiên ‘ngăn lớn’ để giải quyết ngập do triều cường TP.HCM",
    "u": "https://tuoitre.vn/thu-truong-bo-nong-nghiep-va-moi-truong-uu-tien-ngan-lon-de-giai-quyet-ngap-do-trieu-cuong-tphcm-100261218133449274.htm",
@@ -1101,19 +1112,6 @@ window.TIN_NGAP = {
    "c": "hcmc",
    "fp": [],
    "z": [],
-   "canh": 1
-  },
-  {
-   "t": "Triều cường nhấn chìm nhiều tuyến đường ở TP HCM",
-   "u": "https://vnexpress.net/trieu-cuong-nhan-chim-nhieu-tuyen-duong-o-tp-hcm-5137591.html",
-   "s": "VnExpress",
-   "d": "2026-10-27",
-   "img": "https://vcdn1-vnexpress.vnecdn.net/2026/10/27/wm1-2aobor8rsohxdedvlgpksiggagkhgaqhvdh3ayto-1793103809.jpg?w=1200&amp;h=0&amp;q=100&amp;dpr=1&amp;fit=crop&amp;s=jUfsVTT0zOJS5BuzwIINZg",
-   "c": "hcmc",
-   "fp": [],
-   "z": [
-    "District 7"
-   ],
    "canh": 1
   },
   {
