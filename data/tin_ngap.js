@@ -2,9 +2,20 @@
    Sinh bởi tools/thu_thap_tin.mjs, chạy theo lịch trong
    .github/workflows/tin-ngap.yml. Ảnh và bản quyền thuộc các toà soạn. */
 window.TIN_NGAP = {
- "capNhat": "2026-12-22T03:45:04.054Z",
+ "capNhat": "2026-12-22T17:54:50.195Z",
  "nguon": "RSS công khai của các toà soạn Việt Nam + Google News. Ảnh và bản quyền thuộc toà soạn; chỉ hiện ảnh do chính họ đặt trong feed của mình, luôn kèm tên báo và liên kết về bài gốc.",
  "items": [
+  {
+   "t": "Nắng nóng và ngập úng ở đô thị có thể là tình huống khẩn cấp về sức khỏe cộng đồng",
+   "u": "https://tuoitre.vn/nang-nong-va-ngap-ung-o-do-thi-co-the-la-tinh-huong-khan-cap-ve-suc-khoe-cong-dong-100261222142857195.htm",
+   "s": "Tuổi Trẻ",
+   "d": "2026-12-22",
+   "img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/22/base64-1797924686923904891751-39-98-1184-1930-crop-17979260404141913821486.jpeg",
+   "c": "hcmc",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
   {
    "t": "Miền Bắc rét hại, miền Trung mưa lớn, miền Nam nắng nóng",
    "u": "https://www.sggp.org.vn/mien-bac-ret-hai-mien-trung-mua-lon-mien-nam-nang-nong-post887525.html",
@@ -1101,17 +1112,6 @@ window.TIN_NGAP = {
    "z": [
     "Thu Duc Old"
    ],
-   "canh": 1
-  },
-  {
-   "t": "Triều cường ngập nửa bánh xe, người dân TPHCM lội bì bõm về nhà",
-   "u": "https://dantri.com.vn/thoi-su/trieu-cuong-ngap-nua-banh-xe-nguoi-dan-tphcm-loi-bi-bom-ve-nha-20261027194903809.htm",
-   "s": "Dân Trí",
-   "d": "2026-10-27",
-   "img": "https://icdn.dantri.com.vn/2026/10/27/1793104374255149931244664441694768382599798549103632ec2e92d3760bb435df19afd1fc28465-1793104482782.jpg",
-   "c": "hcmc",
-   "fp": [],
-   "z": [],
    "canh": 1
   },
   {
