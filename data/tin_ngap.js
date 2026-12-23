@@ -2,9 +2,20 @@
    Sinh bởi tools/thu_thap_tin.mjs, chạy theo lịch trong
    .github/workflows/tin-ngap.yml. Ảnh và bản quyền thuộc các toà soạn. */
 window.TIN_NGAP = {
- "capNhat": "2026-12-22T17:54:50.195Z",
+ "capNhat": "2026-12-23T03:13:33.571Z",
  "nguon": "RSS công khai của các toà soạn Việt Nam + Google News. Ảnh và bản quyền thuộc toà soạn; chỉ hiện ảnh do chính họ đặt trong feed của mình, luôn kèm tên báo và liên kết về bài gốc.",
  "items": [
+  {
+   "t": "Bài toán chống ngập cho TP.HCM: Từ công trình đơn lẻ đến quản trị tổng thể theo lưu vực",
+   "u": "https://baoxaydung.vn/bai-toan-chong-ngap-cho-tphcm-tu-cong-trinh-don-le-den-quan-tri-tong-the-theo-luu-vuc-192261222192359034.htm",
+   "s": "Báo Giao thông",
+   "d": "2026-12-23",
+   "img": "https://baoxaydung.mediacdn.vn/zoom/600_315/603483875699699712/2026/12/22/tai-xuong-1-17979421322652127500587-0-0-1094-1750-crop-17979421370582085665918.jpg",
+   "c": "hcmc",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
   {
    "t": "Nắng nóng và ngập úng ở đô thị có thể là tình huống khẩn cấp về sức khỏe cộng đồng",
    "u": "https://tuoitre.vn/nang-nong-va-ngap-ung-o-do-thi-co-the-la-tinh-huong-khan-cap-ve-suc-khoe-cong-dong-100261222142857195.htm",
@@ -1099,19 +1110,6 @@ window.TIN_NGAP = {
    "c": "hcmc",
    "fp": [],
    "z": [],
-   "canh": 1
-  },
-  {
-   "t": "Chợ đầu mối Thủ Đức hóa “chợ nổi miền Tây” giữa triều cường",
-   "u": "https://dantri.com.vn/thoi-su/cho-dau-moi-thu-duc-hoa-cho-noi-mien-tay-giua-trieu-cuong-20261027203652411.htm",
-   "s": "Dân Trí",
-   "d": "2026-10-27",
-   "img": "https://icdn.dantri.com.vn/2026/10/27/akasl-edited-1793110237452.jpg",
-   "c": "hcmc",
-   "fp": [],
-   "z": [
-    "Thu Duc Old"
-   ],
    "canh": 1
   },
   {
