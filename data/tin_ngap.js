@@ -2,7 +2,7 @@
    Sinh bởi tools/thu_thap_tin.mjs, chạy theo lịch trong
    .github/workflows/tin-ngap.yml. Ảnh và bản quyền thuộc các toà soạn. */
 window.TIN_NGAP = {
- "capNhat": "2026-12-23T17:48:15.673Z",
+ "capNhat": "2026-12-24T03:05:59.414Z",
  "nguon": "RSS công khai của các toà soạn Việt Nam + Google News. Ảnh và bản quyền thuộc toà soạn; chỉ hiện ảnh do chính họ đặt trong feed của mình, luôn kèm tên báo và liên kết về bài gốc.",
  "items": [
   {
@@ -11,6 +11,17 @@ window.TIN_NGAP = {
    "s": "Báo Giao thông",
    "d": "2026-12-23",
    "img": "https://baoxaydung.mediacdn.vn/zoom/600_315/603483875699699712/2026/12/22/tai-xuong-1-17979421322652127500587-0-0-1094-1750-crop-17979421370582085665918.jpg",
+   "c": "hcmc",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
+  {
+   "t": "Cảnh báo triều cường ở TPHCM vượt báo động 3 dịp Giáng sinh",
+   "u": "https://dantri.com.vn/thoi-su/canh-bao-trieu-cuong-o-tphcm-vuot-bao-dong-3-dip-giang-sinh-20261223170848401.htm",
+   "s": "Dân Trí",
+   "d": "2026-12-23",
+   "img": "https://cdnphoto.dantri.com.vn/bi9CSeHQhujvFwCK3J9oVCJcE5I=/2026/12/23/tc-1798020456724.jpg",
    "c": "hcmc",
    "fp": [],
    "z": [],
@@ -1096,17 +1107,6 @@ window.TIN_NGAP = {
    "s": "Tiền Phong",
    "d": "2026-10-27",
    "img": "https://cdn.tienphong.vn/images/nsgp9dvlAamgUjJTw8t8VQ_o56JBY3nlcLjwxxzCaOrGjKq5FWWH95706ehVL4Lq/tp-ngap.jpg.avif",
-   "c": "hcmc",
-   "fp": [],
-   "z": [],
-   "canh": 1
-  },
-  {
-   "t": "Nước dâng nửa mét tràn vào nhà dân ở TP HCM",
-   "u": "https://tienphong.vn/nuoc-dang-nua-met-tran-vao-nha-dan-o-tp-hcm-post1889151.tpo",
-   "s": "Tiền Phong",
-   "d": "2026-10-27",
-   "img": "https://cdn.tienphong.vn/images/vuPmvkJtQCmhN6SmwhHshpOv5O_NVhbSDBNwLIGqFiUOGJcf-dTxx70YJ46tzxyNhCLCjKFhyUKCDt_WK1L0O1pjEGVxP17rD3kmLbMC4NCCsBaiLA2ebrj18eNIOrIY-09_3NjGMHPh_VL6-R9nawpVywrqMptRBHo5aE_O5BI/1793101742070-8698057872782516609-8698057872782516609-0234f5022e236417585b4459120c7cdb-7153.jpg.avif",
    "c": "hcmc",
    "fp": [],
    "z": [],
