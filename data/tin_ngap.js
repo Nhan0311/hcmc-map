@@ -2,7 +2,7 @@
    Sinh bởi tools/thu_thap_tin.mjs, chạy theo lịch trong
    .github/workflows/tin-ngap.yml. Ảnh và bản quyền thuộc các toà soạn. */
 window.TIN_NGAP = {
- "capNhat": "2026-12-26T02:51:27.196Z",
+ "capNhat": "2026-12-26T16:48:34.244Z",
  "nguon": "RSS công khai của các toà soạn Việt Nam + Google News. Ảnh và bản quyền thuộc toà soạn; chỉ hiện ảnh do chính họ đặt trong feed của mình, luôn kèm tên báo và liên kết về bài gốc.",
  "items": [
   {
@@ -22,6 +22,72 @@ window.TIN_NGAP = {
    "s": "Dân Trí",
    "d": "2026-12-26",
    "img": "https://cdnphoto.dantri.com.vn/1NFOOfHeZoEHhgDkME-4ZyQi_DU=/2026/12/26/tran3-1798251323698.jpg",
+   "c": "hcmc",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
+  {
+   "t": "Vụ ngập khu Thanh Đa: Không có việc vỡ đê bao",
+   "u": "https://www.sggp.org.vn/vu-ngap-khu-thanh-da-khong-co-viec-vo-de-bao-post888701.html",
+   "s": "SGGP",
+   "d": "2026-12-26",
+   "img": "https://image.sggp.org.vn/w800/Uploaded/2026/agesfjbfjpy/2026_12_26/lenh-8287.jpg.webp",
+   "c": "hcmc",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
+  {
+   "t": "Triều cường gây ngập khu Thanh Đa, cuộc sống người dân đảo lộn",
+   "u": "https://www.sggp.org.vn/trieu-cuong-gay-ngap-khu-thanh-da-cuoc-song-nguoi-dan-dao-lon-post888675.html",
+   "s": "SGGP",
+   "d": "2026-12-26",
+   "img": "https://image.sggp.org.vn/w800/Uploaded/2026/evesfnbfjpy/2026_12_26/1798266856391-2160397230754141370-1062801895798653950-5fc23e42d05d341416a0c4361b9ffd4c-5094.jpg.webp",
+   "c": "hcmc",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
+  {
+   "t": "Triều cường dâng cao gây ngập nhiều hộ dân ở Thanh Đa, khu phố cảnh báo khẩn về an toàn điện",
+   "u": "https://tuoitre.vn/trieu-cuong-dang-cao-gay-ngap-nhieu-ho-dan-o-thanh-da-khu-pho-canh-bao-khan-ve-an-toan-dien-100261226082035999.htm",
+   "s": "Tuổi Trẻ",
+   "d": "2026-12-26",
+   "img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/26/base64-17982478011371545559668-0-0-1200-1919-crop-1798252572122471709727.jpeg",
+   "c": "hcmc",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
+  {
+   "t": "Triều cường dâng bất ngờ, người dân Thanh Đa chật vật trắng đêm chống ngập",
+   "u": "https://vtcnews.vn/trieu-cuong-dang-bat-ngo-nguoi-dan-thanh-da-chat-vat-trang-dem-chong-ngap-ar1059927.html",
+   "s": "VTC News",
+   "d": "2026-12-26",
+   "img": "https://cdn-i.vtcnews.vn/resize/gn/upload/2026/12/26/img-6376-13113025.jpg",
+   "c": "hcmc",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
+  {
+   "t": "Triều cường gây ngập lụt ở Thanh Đa, phường bác thông tin vỡ đê bao",
+   "u": "https://vtcnews.vn/trieu-cuong-gay-ngap-lut-o-thanh-da-phuong-bac-thong-tin-vo-de-bao-ar1059906.html",
+   "s": "VTC News",
+   "d": "2026-12-26",
+   "img": "https://cdn-i.vtcnews.vn/resize/gn/upload/2026/12/26/977404776-122143034979250305-2675113131208333874-n-10391115.jpg",
+   "c": "hcmc",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
+  {
+   "t": "TP.HCM: Vỡ bờ bao Thanh Đa, người dân hối hả di dời tài sản chạy ngập",
+   "u": "https://znews.vn/tphcm-vo-bo-bao-thanh-da-nguoi-dan-hoi-ha-di-doi-tai-san-chay-ngap-post1704845.html",
+   "s": "Znews",
+   "d": "2026-12-26",
+   "img": "https://photo.znews.vn/w660/Uploaded/wohuhuo/2026_12_26/anh_4651avif.jpg",
    "c": "hcmc",
    "fp": [],
    "z": [],
@@ -1039,74 +1105,6 @@ window.TIN_NGAP = {
    "s": "Tuổi Trẻ",
    "d": "2026-10-28",
    "img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/10/28/sua-xe-trieu-cuong-edit-17931919066511028834196-106-0-1706-2560-crop-17931919350927555375.jpg",
-   "c": "hcmc",
-   "fp": [],
-   "z": [],
-   "canh": 1
-  },
-  {
-   "t": "Triều cường gây ngập nhiều tuyến đường ven sông Sài Gòn",
-   "u": "https://www.sggp.org.vn/trieu-cuong-gay-ngap-nhieu-tuyen-duong-ven-song-sai-gon-post878940.html",
-   "s": "SGGP",
-   "d": "2026-10-28",
-   "img": "https://image.sggp.org.vn/w800/Uploaded/2026/tpuokbf/2026_10_28/img-4935-5203-7884.jpeg.webp",
-   "c": "hcmc",
-   "fp": [],
-   "z": [],
-   "canh": 1
-  },
-  {
-   "t": "Shipper lội nước giao hàng giữa triều cường ở TPHCM",
-   "u": "https://vietnamnet.vn/shipper-loi-nuoc-giao-hang-giua-trieu-cuong-o-tphcm-2569359.html",
-   "s": "VietnamNet",
-   "d": "2026-10-28",
-   "img": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/10/28/shipper-loi-nuoc-giao-hang-giua-trieu-cuong-o-tphcm-2641.jpg?width=0&s=oRBf7JDPVjacDN2mhnKzHA",
-   "c": "hcmc",
-   "fp": [],
-   "z": [],
-   "canh": 1
-  },
-  {
-   "t": "TPHCM và Nam Bộ có mưa gia tăng, đề phòng ngập úng",
-   "u": "https://dantri.com.vn/thoi-su/tphcm-va-nam-bo-co-mua-gia-tang-de-phong-ngap-ung-20261028221725247.htm",
-   "s": "Dân Trí",
-   "d": "2026-10-28",
-   "img": "https://icdn.dantri.com.vn/2026/10/26/ng1-1793009898336.jpg",
-   "c": "hcmc",
-   "fp": [],
-   "z": [],
-   "canh": 1
-  },
-  {
-   "t": "Xe ba gác “giải cứu” người và xe máy giữa dòng triều cường ở TPHCM",
-   "u": "https://dantri.com.vn/dt360/xe-ba-gac-giai-cuu-nguoi-va-xe-may-giua-dong-trieu-cuong-o-tphcm-20261028212527162.htm",
-   "s": "Dân Trí",
-   "d": "2026-10-28",
-   "img": "https://icdn.dantri.com.vn/2026/10/28/xebagac-1793197416636.gif",
-   "c": "hcmc",
-   "fp": [
-    "Phạm Hữu Lầu"
-   ],
-   "z": [],
-   "canh": 1
-  },
-  {
-   "t": "TP.HCM có nơi mưa to chiều tối, triều cường cao hết ngày 31/10",
-   "u": "https://lifestyle.zingnews.vn/tphcm-co-noi-mua-to-chieu-toi-trieu-cuong-cao-het-ngay-3110-post1692774.html",
-   "s": "Znews",
-   "d": "2026-10-28",
-   "img": "https://photo.znews.vn/w660/Uploaded/anqyy/2026_10_23/ngap_3_znews.jpg",
-   "c": "hcmc",
-   "fp": [],
-   "z": [],
-   "canh": 1
-  },
-  {
-   "t": "Chiều nay, 27-10, triều cường tại TPHCM tiếp tục vượt mức báo động 3",
-   "u": "https://www.sggp.org.vn/chieu-nay-27-10-trieu-cuong-tai-tphcm-tiep-tuc-vuot-muc-bao-dong-3-post878594.html",
-   "s": "SGGP",
-   "d": "2026-10-27",
-   "img": "https://image.sggp.org.vn/w800/Uploaded/2026/chuwobj/2026_10_27/img-3137-9046-7195.jpeg.webp",
    "c": "hcmc",
    "fp": [],
    "z": [],
