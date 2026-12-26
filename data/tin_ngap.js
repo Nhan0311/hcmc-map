@@ -2,9 +2,31 @@
    Sinh bởi tools/thu_thap_tin.mjs, chạy theo lịch trong
    .github/workflows/tin-ngap.yml. Ảnh và bản quyền thuộc các toà soạn. */
 window.TIN_NGAP = {
- "capNhat": "2026-12-25T17:34:34.404Z",
+ "capNhat": "2026-12-26T02:51:27.196Z",
  "nguon": "RSS công khai của các toà soạn Việt Nam + Google News. Ảnh và bản quyền thuộc toà soạn; chỉ hiện ảnh do chính họ đặt trong feed của mình, luôn kèm tên báo và liên kết về bài gốc.",
  "items": [
+  {
+   "t": "Vỡ đê bao khu Thanh Đa - Bình Quới, nhiều nhà dân bị ngập vì triều cường",
+   "u": "https://tuoitre.vn/vo-de-bao-khu-thanh-da-binh-quoi-nhieu-nha-dan-bi-ngap-vi-trieu-cuong-100261226065834074.htm",
+   "s": "Tuổi Trẻ",
+   "d": "2026-12-26",
+   "img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/26/trieu-cuong-edit-1798244751978311504851-268-50-1836-2560-crop-1798244835446978955929.jpg",
+   "c": "hcmc",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
+  {
+   "t": "Vỡ bờ bao bán đảo Thanh Đa ở TPHCM, nhiều nhà dân bị ngập",
+   "u": "https://dantri.com.vn/thoi-su/vo-bo-bao-ban-dao-thanh-da-o-tphcm-nhieu-nha-dan-bi-ngap-20261226091823861.htm",
+   "s": "Dân Trí",
+   "d": "2026-12-26",
+   "img": "https://cdnphoto.dantri.com.vn/1NFOOfHeZoEHhgDkME-4ZyQi_DU=/2026/12/26/tran3-1798251323698.jpg",
+   "c": "hcmc",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
   {
    "t": "Bài toán chống ngập cho TP.HCM: Từ công trình đơn lẻ đến quản trị tổng thể theo lưu vực",
    "u": "https://baoxaydung.vn/bai-toan-chong-ngap-cho-tphcm-tu-cong-trinh-don-le-den-quan-tri-tong-the-theo-luu-vuc-192261222192359034.htm",
@@ -1085,28 +1107,6 @@ window.TIN_NGAP = {
    "s": "SGGP",
    "d": "2026-10-27",
    "img": "https://image.sggp.org.vn/w800/Uploaded/2026/chuwobj/2026_10_27/img-3137-9046-7195.jpeg.webp",
-   "c": "hcmc",
-   "fp": [],
-   "z": [],
-   "canh": 1
-  },
-  {
-   "t": "TP.HCM: Hai khung giờ cần lưu ý triều cường có thể đạt đỉnh",
-   "u": "https://lifestyle.zingnews.vn/tphcm-hai-khung-gio-can-luu-y-trieu-cuong-co-the-dat-dinh-post1692263.html",
-   "s": "Znews",
-   "d": "2026-10-27",
-   "img": "https://photo.znews.vn/w660/Uploaded/uohusah/2023_04_18/trieu_cuong.jpg",
-   "c": "hcmc",
-   "fp": [],
-   "z": [],
-   "canh": 1
-  },
-  {
-   "t": "Nước tràn vào nhà, người dân TPHCM tất tả đắp bao cát 'chạy' ngập",
-   "u": "https://tienphong.vn/nuoc-tran-vao-nha-nguoi-dan-tphcm-tat-ta-dap-bao-cat-chay-ngap-post1889152.tpo",
-   "s": "Tiền Phong",
-   "d": "2026-10-27",
-   "img": "https://cdn.tienphong.vn/images/nsgp9dvlAamgUjJTw8t8VQ_o56JBY3nlcLjwxxzCaOrGjKq5FWWH95706ehVL4Lq/tp-ngap.jpg.avif",
    "c": "hcmc",
    "fp": [],
    "z": [],
