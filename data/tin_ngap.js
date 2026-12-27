@@ -2,9 +2,20 @@
    Sinh bởi tools/thu_thap_tin.mjs, chạy theo lịch trong
    .github/workflows/tin-ngap.yml. Ảnh và bản quyền thuộc các toà soạn. */
 window.TIN_NGAP = {
- "capNhat": "2026-12-27T02:23:30.007Z",
+ "capNhat": "2026-12-27T17:18:54.556Z",
  "nguon": "RSS công khai của các toà soạn Việt Nam + Google News. Ảnh và bản quyền thuộc toà soạn; chỉ hiện ảnh do chính họ đặt trong feed của mình, luôn kèm tên báo và liên kết về bài gốc.",
  "items": [
+  {
+   "t": "Hà Nội tính xây hầm chống ngập ở độ sâu đến 40m",
+   "u": "https://vietnamnet.vn/ha-noi-tinh-xay-ham-chong-ngap-o-do-sau-den-40m-2588982.html",
+   "s": "VietnamNet",
+   "d": "2026-12-27",
+   "img": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/27/ha-noi-tinh-xay-ham-chong-ngap-o-do-sau-den-40m-753.jpg?width=0&s=8aSMgGsgTwGN0hhnmrZr4Q",
+   "c": "hanoi",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
   {
    "t": "Vỡ đê bao khu Thanh Đa - Bình Quới, nhiều nhà dân bị ngập vì triều cường",
    "u": "https://tuoitre.vn/vo-de-bao-khu-thanh-da-binh-quoi-nhieu-nha-dan-bi-ngap-vi-trieu-cuong-100261226065834074.htm",
@@ -2066,17 +2077,6 @@ window.TIN_NGAP = {
    "s": "Báo Giao thông",
    "d": "2026-09-17",
    "img": "https://baoxaydung.mediacdn.vn/zoom/600_315/603483875699699712/2026/9/17/pho-chu-tich-thanh-pho-1789627454621895772540-268-43-1521-2048-crop-1789627462264715131305.jpg",
-   "c": "hanoi",
-   "fp": [],
-   "z": [],
-   "canh": 1
-  },
-  {
-   "t": "Nam sinh viên nghi bị nước cuốn mất tích khi đi qua đường ngập sâu ở Hà Nội",
-   "u": "https://dantri.com.vn/giao-duc/nam-sinh-vien-nghi-bi-nuoc-cuon-mat-tich-khi-di-qua-duong-ngap-sau-o-ha-noi-20260917230957064.htm",
-   "s": "Dân Trí",
-   "d": "2026-09-17",
-   "img": "https://icdn.dantri.com.vn/2026/09/17/hien-truong-3-edited-1789660881876.jpg",
    "c": "hanoi",
    "fp": [],
    "z": [],
