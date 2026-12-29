@@ -2,9 +2,20 @@
    Sinh bởi tools/thu_thap_tin.mjs, chạy theo lịch trong
    .github/workflows/tin-ngap.yml. Ảnh và bản quyền thuộc các toà soạn. */
 window.TIN_NGAP = {
- "capNhat": "2026-12-29T04:36:07.275Z",
+ "capNhat": "2026-12-29T18:41:00.703Z",
  "nguon": "RSS công khai của các toà soạn Việt Nam + Google News. Ảnh và bản quyền thuộc toà soạn; chỉ hiện ảnh do chính họ đặt trong feed của mình, luôn kèm tên báo và liên kết về bài gốc.",
  "items": [
+  {
+   "t": "ĐBSCL: Tập trung khắc phục thiệt hại do triều cường",
+   "u": "https://www.sggp.org.vn/dbscl-tap-trung-khac-phuc-thiet-hai-do-trieu-cuong-post889120.html",
+   "s": "SGGP",
+   "d": "2026-12-29",
+   "img": "https://image.sggp.org.vn/w800/Uploaded/2026/ahuaohp/2026_12_29/2aobormrzjwxinsj2n3nh7ua6kjme6ikiv5bx7xy-7877.jpg.webp",
+   "c": "hcmc",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
   {
    "t": "Hà Nội tính xây hầm chống ngập ở độ sâu đến 40m",
    "u": "https://vietnamnet.vn/ha-noi-tinh-xay-ham-chong-ngap-o-do-sau-den-40m-2588982.html",
@@ -1105,17 +1116,6 @@ window.TIN_NGAP = {
    "s": "Tiền Phong",
    "d": "2026-10-28",
    "img": "https://cdn.tienphong.vn/images/wAbZN0m8Lox5qlUOi5ClAM_qkdodPREJFGqENXP3XY1BHwAV2JvQzXLgGZJk5nss/100825.gif",
-   "c": "hcmc",
-   "fp": [],
-   "z": [],
-   "canh": 1
-  },
-  {
-   "t": "Người dân TP.HCM ứng phó triều cường, không để bị động hư đồ đạc",
-   "u": "https://tuoitre.vn/nguoi-dan-tphcm-ung-pho-trieu-cuong-khong-de-bi-dong-hu-do-dac-100261028192446612.htm",
-   "s": "Tuổi Trẻ",
-   "d": "2026-10-28",
-   "img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/10/28/sua-xe-trieu-cuong-edit-17931919066511028834196-106-0-1706-2560-crop-17931919350927555375.jpg",
    "c": "hcmc",
    "fp": [],
    "z": [],
