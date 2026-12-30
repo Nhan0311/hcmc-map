@@ -2,9 +2,20 @@
    Sinh bởi tools/thu_thap_tin.mjs, chạy theo lịch trong
    .github/workflows/tin-ngap.yml. Ảnh và bản quyền thuộc các toà soạn. */
 window.TIN_NGAP = {
- "capNhat": "2026-12-29T18:41:00.703Z",
+ "capNhat": "2026-12-30T03:23:05.146Z",
  "nguon": "RSS công khai của các toà soạn Việt Nam + Google News. Ảnh và bản quyền thuộc toà soạn; chỉ hiện ảnh do chính họ đặt trong feed của mình, luôn kèm tên báo và liên kết về bài gốc.",
  "items": [
+  {
+   "t": "Miền Bắc chuyển mưa rét trong ngày đầu năm mới",
+   "u": "https://tienphong.vn/mien-bac-chuyen-mua-ret-trong-ngay-dau-nam-moi-post1907549.tpo",
+   "s": "Tiền Phong",
+   "d": "2026-12-30",
+   "img": "https://cdn.tienphong.vn/images/Cnj4WjvRBHYQoCoEhCPn8osWRbFryILayEI1B6qrXKdLrYow-SRlbPAsNbCoTQV18Mp-qVYE8YAbWQhCfn8A_g/image-7.jpg.avif",
+   "c": "hanoi",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
   {
    "t": "ĐBSCL: Tập trung khắc phục thiệt hại do triều cường",
    "u": "https://www.sggp.org.vn/dbscl-tap-trung-khac-phuc-thiet-hai-do-trieu-cuong-post889120.html",
@@ -2069,17 +2080,6 @@ window.TIN_NGAP = {
    "z": [
     "An Khánh"
    ],
-   "canh": 1
-  },
-  {
-   "t": "Hà Nội chủ động từ cơ sở, sẵn sàng ứng phó mưa lũ",
-   "u": "https://baoxaydung.vn/ha-noi-chu-dong-tu-co-so-san-sang-ung-pho-mua-lu-192260917134429251.htm",
-   "s": "Báo Giao thông",
-   "d": "2026-09-17",
-   "img": "https://baoxaydung.mediacdn.vn/zoom/600_315/603483875699699712/2026/9/17/pho-chu-tich-thanh-pho-1789627454621895772540-268-43-1521-2048-crop-1789627462264715131305.jpg",
-   "c": "hanoi",
-   "fp": [],
-   "z": [],
    "canh": 1
   }
  ]
