@@ -2,9 +2,22 @@
    Sinh bởi tools/thu_thap_tin.mjs, chạy theo lịch trong
    .github/workflows/tin-ngap.yml. Ảnh và bản quyền thuộc các toà soạn. */
 window.TIN_NGAP = {
- "capNhat": "2026-12-30T03:23:05.146Z",
+ "capNhat": "2026-12-30T18:21:20.417Z",
  "nguon": "RSS công khai của các toà soạn Việt Nam + Google News. Ảnh và bản quyền thuộc toà soạn; chỉ hiện ảnh do chính họ đặt trong feed của mình, luôn kèm tên báo và liên kết về bài gốc.",
  "items": [
+  {
+   "t": "TP.HCM giải quyết 30 điểm ngập, di dời 12.500 nh&agrave; ven k&ecirc;nh năm 2027",
+   "u": "https://thanhnien.vn/tphcm-giai-quyet-30-diem-ngap-di-doi-12500-nha-ven-kenh-nam-2027-185261230145420817.htm",
+   "s": "Thanh Niên",
+   "d": "2026-12-30",
+   "img": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/30/tnw-kenh-doi-tphcm-sy-dong-17986180153881651926585-215-510-2936-4864-crop-17986180435031130122874-1798618071875434907603.jpg",
+   "c": "hcmc",
+   "fp": [],
+   "z": [
+    "Thu Duc Old"
+   ],
+   "canh": 1
+  },
   {
    "t": "Miền Bắc chuyển mưa rét trong ngày đầu năm mới",
    "u": "https://tienphong.vn/mien-bac-chuyen-mua-ret-trong-ngay-dau-nam-moi-post1907549.tpo",
@@ -1117,17 +1130,6 @@ window.TIN_NGAP = {
    "d": "2026-10-29",
    "img": "https://icdn.dantri.com.vn/2026/10/29/179328845983821305391328634011464327133637762183462d1134afa2583d9f480e6fee8d687896d-1793289229717.jpg",
    "c": "hanoi",
-   "fp": [],
-   "z": [],
-   "canh": 1
-  },
-  {
-   "t": "TPHCM: Đường vào nhà hàng ngập sâu, khách phải đi thuyền tự chế",
-   "u": "https://tienphong.vn/tphcm-duong-vao-nha-hang-ngap-sau-khach-phai-di-thuyen-tu-che-post1889459.tpo",
-   "s": "Tiền Phong",
-   "d": "2026-10-28",
-   "img": "https://cdn.tienphong.vn/images/wAbZN0m8Lox5qlUOi5ClAM_qkdodPREJFGqENXP3XY1BHwAV2JvQzXLgGZJk5nss/100825.gif",
-   "c": "hcmc",
    "fp": [],
    "z": [],
    "canh": 1
