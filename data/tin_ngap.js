@@ -2,9 +2,20 @@
    Sinh bởi tools/thu_thap_tin.mjs, chạy theo lịch trong
    .github/workflows/tin-ngap.yml. Ảnh và bản quyền thuộc các toà soạn. */
 window.TIN_NGAP = {
- "capNhat": "2027-01-01T03:41:06.746Z",
+ "capNhat": "2027-01-01T18:47:52.579Z",
  "nguon": "RSS công khai của các toà soạn Việt Nam + Google News. Ảnh và bản quyền thuộc toà soạn; chỉ hiện ảnh do chính họ đặt trong feed của mình, luôn kèm tên báo và liên kết về bài gốc.",
  "items": [
+  {
+   "t": "Hà Nội tăng tốc xử lý 9 điểm ùn tắc, đẩy mạnh chống ngập đô thị",
+   "u": "https://baoxaydung.vn/ha-noi-tang-toc-xu-ly-9-diem-un-tac-day-manh-chong-ngap-do-thi-192270101161800782.htm",
+   "s": "Báo Giao thông",
+   "d": "2027-01-01",
+   "img": "https://baoxaydung.mediacdn.vn/zoom/600_315/603483875699699712/2027/1/1/b4b6828d55ecd6b28ffd-17987950011951880318778-0-0-1600-2560-crop-17987950405221638572914.jpg",
+   "c": "hanoi",
+   "fp": [],
+   "z": [],
+   "canh": 1
+  },
   {
    "t": "TP.HCM giải quyết 30 điểm ngập, di dời 12.500 nh&agrave; ven k&ecirc;nh năm 2027",
    "u": "https://thanhnien.vn/tphcm-giai-quyet-30-diem-ngap-di-doi-12500-nha-ven-kenh-nam-2027-185261230145420817.htm",
@@ -2068,19 +2079,6 @@ window.TIN_NGAP = {
    "fp": [],
    "z": [
     "Quảng Bị"
-   ],
-   "canh": 1
-  },
-  {
-   "t": "‘Nhà giàu cũng khóc’: Biệt thự triệu đô ở Hà Nội ngập giữa ‘biển nước’",
-   "u": "https://vietnamnet.vn/nha-giau-cung-khoc-biet-thu-trieu-do-o-ha-noi-ngap-giua-bien-nuoc-2556080.html",
-   "s": "VietnamNet",
-   "d": "2026-09-17",
-   "img": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/9/17/nha-giau-cung-khoc-biet-thu-trieu-do-o-ha-noi-ngap-giua-bien-nuoc-2462.jpg?width=0&s=cfd19iii5n97cYgo-5uIpw",
-   "c": "hanoi",
-   "fp": [],
-   "z": [
-    "An Khánh"
    ],
    "canh": 1
   }
